@@ -1,3 +1,5 @@
 # obama api
 
-## [api.obamabot.ml/v2](https://api.obamabot.ml/v2)
+Check V1 before going to v2 [api.obamabot.ml/v1](https://api.obamabot.ml/v1)
+
+
